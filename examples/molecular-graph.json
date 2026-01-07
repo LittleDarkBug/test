@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "name": "Graphe moléculaire",
+    "description": "Structure de connexions moléculaires"
+  },
+  "nodes": [
+    { "id": "C1", "label": "Carbone 1", "attributes": { "element": "C", "charge": 0 } },
+    { "id": "C2", "label": "Carbone 2", "attributes": { "element": "C", "charge": 0 } },
+    { "id": "C3", "label": "Carbone 3", "attributes": { "element": "C", "charge": 0 } },
+    { "id": "C4", "label": "Carbone 4", "attributes": { "element": "C", "charge": 0 } },
+    { "id": "O1", "label": "Oxygène 1", "attributes": { "element": "O", "charge": -1 } },
+    { "id": "O2", "label": "Oxygène 2", "attributes": { "element": "O", "charge": 0 } },
+    { "id": "N1", "label": "Azote 1", "attributes": { "element": "N", "charge": 0 } },
+    { "id": "H1", "label": "Hydrogène 1", "attributes": { "element": "H", "charge": 0 } },
+    { "id": "H2", "label": "Hydrogène 2", "attributes": { "element": "H", "charge": 0 } },
+    { "id": "H3", "label": "Hydrogène 3", "attributes": { "element": "H", "charge": 0 } }
+  ],
+  "edges": [
+    { "source": "C1", "target": "C2", "weight": 2 },
+    { "source": "C2", "target": "C3", "weight": 1 },
+    { "source": "C3", "target": "C4", "weight": 2 },
+    { "source": "C4", "target": "N1", "weight": 1 },
+    { "source": "C1", "target": "O1", "weight": 2 },
+    { "source": "C2", "target": "O2", "weight": 1 },
+    { "source": "N1", "target": "H1", "weight": 1 },
+    { "source": "N1", "target": "H2", "weight": 1 },
+    { "source": "O2", "target": "H3", "weight": 1 }
+  ]
+}

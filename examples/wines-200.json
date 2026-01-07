@@ -1,0 +1,6206 @@
+{
+  "nodes": [
+    {
+      "id": "w001",
+      "label": "Wine 1",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 1987,
+        "rating": 83,
+        "price": 22.03,
+        "body": 4,
+        "sweetness": 5,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w002",
+      "label": "Wine 2",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 1994,
+        "rating": 96,
+        "price": 39.06,
+        "body": 7,
+        "sweetness": 10,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w003",
+      "label": "Wine 3",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2001,
+        "rating": 78,
+        "price": 56.09,
+        "body": 10,
+        "sweetness": 4,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w004",
+      "label": "Wine 4",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2008,
+        "rating": 91,
+        "price": 73.12,
+        "body": 3,
+        "sweetness": 9,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w005",
+      "label": "Wine 5",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2015,
+        "rating": 73,
+        "price": 90.15,
+        "body": 6,
+        "sweetness": 3,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w006",
+      "label": "Wine 6",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2022,
+        "rating": 86,
+        "price": 107.18,
+        "body": 9,
+        "sweetness": 8,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w007",
+      "label": "Wine 7",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1984,
+        "rating": 99,
+        "price": 124.21,
+        "body": 2,
+        "sweetness": 2,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w008",
+      "label": "Wine 8",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 1991,
+        "rating": 81,
+        "price": 141.24,
+        "body": 5,
+        "sweetness": 7,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w009",
+      "label": "Wine 9",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1998,
+        "rating": 94,
+        "price": 158.27,
+        "body": 8,
+        "sweetness": 1,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w010",
+      "label": "Wine 10",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2005,
+        "rating": 76,
+        "price": 175.3,
+        "body": 1,
+        "sweetness": 6,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w011",
+      "label": "Wine 11",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 2012,
+        "rating": 89,
+        "price": 192.33,
+        "body": 4,
+        "sweetness": 0,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w012",
+      "label": "Wine 12",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2019,
+        "rating": 71,
+        "price": 209.36,
+        "body": 7,
+        "sweetness": 5,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w013",
+      "label": "Wine 13",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1981,
+        "rating": 84,
+        "price": 226.39,
+        "body": 10,
+        "sweetness": 10,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w014",
+      "label": "Wine 14",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 1988,
+        "rating": 97,
+        "price": 243.42,
+        "body": 3,
+        "sweetness": 4,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w015",
+      "label": "Wine 15",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1995,
+        "rating": 79,
+        "price": 260.45,
+        "body": 6,
+        "sweetness": 9,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w016",
+      "label": "Wine 16",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2002,
+        "rating": 92,
+        "price": 277.48,
+        "body": 9,
+        "sweetness": 3,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w017",
+      "label": "Wine 17",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2009,
+        "rating": 74,
+        "price": 294.51,
+        "body": 2,
+        "sweetness": 8,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w018",
+      "label": "Wine 18",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2016,
+        "rating": 87,
+        "price": 311.54,
+        "body": 5,
+        "sweetness": 2,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w019",
+      "label": "Wine 19",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2023,
+        "rating": 100,
+        "price": 328.57,
+        "body": 8,
+        "sweetness": 7,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w020",
+      "label": "Wine 20",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 1985,
+        "rating": 82,
+        "price": 345.6,
+        "body": 1,
+        "sweetness": 1,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w021",
+      "label": "Wine 21",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 1992,
+        "rating": 95,
+        "price": 362.63,
+        "body": 4,
+        "sweetness": 6,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w022",
+      "label": "Wine 22",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1999,
+        "rating": 77,
+        "price": 379.66,
+        "body": 7,
+        "sweetness": 0,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w023",
+      "label": "Wine 23",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2006,
+        "rating": 90,
+        "price": 396.69,
+        "body": 10,
+        "sweetness": 5,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w024",
+      "label": "Wine 24",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 2013,
+        "rating": 72,
+        "price": 413.72,
+        "body": 3,
+        "sweetness": 10,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w025",
+      "label": "Wine 25",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2020,
+        "rating": 85,
+        "price": 430.75,
+        "body": 6,
+        "sweetness": 4,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w026",
+      "label": "Wine 26",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1982,
+        "rating": 98,
+        "price": 447.78,
+        "body": 9,
+        "sweetness": 9,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w027",
+      "label": "Wine 27",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 1989,
+        "rating": 80,
+        "price": 464.81,
+        "body": 2,
+        "sweetness": 3,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w028",
+      "label": "Wine 28",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1996,
+        "rating": 93,
+        "price": 481.84,
+        "body": 5,
+        "sweetness": 8,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w029",
+      "label": "Wine 29",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2003,
+        "rating": 75,
+        "price": 498.87,
+        "body": 8,
+        "sweetness": 2,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w030",
+      "label": "Wine 30",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 2010,
+        "rating": 88,
+        "price": 19.9,
+        "body": 1,
+        "sweetness": 7,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w031",
+      "label": "Wine 31",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2017,
+        "rating": 70,
+        "price": 36.93,
+        "body": 4,
+        "sweetness": 1,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w032",
+      "label": "Wine 32",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2024,
+        "rating": 83,
+        "price": 53.96,
+        "body": 7,
+        "sweetness": 6,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w033",
+      "label": "Wine 33",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 1986,
+        "rating": 96,
+        "price": 70.99,
+        "body": 10,
+        "sweetness": 0,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w034",
+      "label": "Wine 34",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 1993,
+        "rating": 78,
+        "price": 87.02,
+        "body": 3,
+        "sweetness": 5,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w035",
+      "label": "Wine 35",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2000,
+        "rating": 91,
+        "price": 104.05,
+        "body": 6,
+        "sweetness": 10,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w036",
+      "label": "Wine 36",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2007,
+        "rating": 73,
+        "price": 121.08,
+        "body": 9,
+        "sweetness": 4,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w037",
+      "label": "Wine 37",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 2014,
+        "rating": 86,
+        "price": 138.11,
+        "body": 2,
+        "sweetness": 9,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w038",
+      "label": "Wine 38",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2021,
+        "rating": 99,
+        "price": 155.14,
+        "body": 5,
+        "sweetness": 3,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w039",
+      "label": "Wine 39",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1983,
+        "rating": 81,
+        "price": 172.17,
+        "body": 8,
+        "sweetness": 8,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w040",
+      "label": "Wine 40",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 1990,
+        "rating": 94,
+        "price": 189.2,
+        "body": 1,
+        "sweetness": 2,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w041",
+      "label": "Wine 41",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1997,
+        "rating": 76,
+        "price": 206.23,
+        "body": 4,
+        "sweetness": 7,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w042",
+      "label": "Wine 42",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2004,
+        "rating": 89,
+        "price": 223.26,
+        "body": 7,
+        "sweetness": 1,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w043",
+      "label": "Wine 43",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 2011,
+        "rating": 71,
+        "price": 240.29,
+        "body": 10,
+        "sweetness": 6,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w044",
+      "label": "Wine 44",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2018,
+        "rating": 84,
+        "price": 257.32,
+        "body": 3,
+        "sweetness": 0,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w045",
+      "label": "Wine 45",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1980,
+        "rating": 97,
+        "price": 274.35,
+        "body": 6,
+        "sweetness": 5,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w046",
+      "label": "Wine 46",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 1987,
+        "rating": 79,
+        "price": 291.38,
+        "body": 9,
+        "sweetness": 10,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w047",
+      "label": "Wine 47",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 1994,
+        "rating": 92,
+        "price": 308.41,
+        "body": 2,
+        "sweetness": 4,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w048",
+      "label": "Wine 48",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2001,
+        "rating": 74,
+        "price": 325.44,
+        "body": 5,
+        "sweetness": 9,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w049",
+      "label": "Wine 49",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2008,
+        "rating": 87,
+        "price": 342.47,
+        "body": 8,
+        "sweetness": 3,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w050",
+      "label": "Wine 50",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2015,
+        "rating": 100,
+        "price": 359.5,
+        "body": 1,
+        "sweetness": 8,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w051",
+      "label": "Wine 51",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2022,
+        "rating": 82,
+        "price": 376.53,
+        "body": 4,
+        "sweetness": 2,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w052",
+      "label": "Wine 52",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1984,
+        "rating": 95,
+        "price": 393.56,
+        "body": 7,
+        "sweetness": 7,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w053",
+      "label": "Wine 53",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 1991,
+        "rating": 77,
+        "price": 410.59,
+        "body": 10,
+        "sweetness": 1,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w054",
+      "label": "Wine 54",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1998,
+        "rating": 90,
+        "price": 427.62,
+        "body": 3,
+        "sweetness": 6,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w055",
+      "label": "Wine 55",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2005,
+        "rating": 72,
+        "price": 444.65,
+        "body": 6,
+        "sweetness": 0,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w056",
+      "label": "Wine 56",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 2012,
+        "rating": 85,
+        "price": 461.68,
+        "body": 9,
+        "sweetness": 5,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w057",
+      "label": "Wine 57",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2019,
+        "rating": 98,
+        "price": 478.71,
+        "body": 2,
+        "sweetness": 10,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w058",
+      "label": "Wine 58",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1981,
+        "rating": 80,
+        "price": 495.74,
+        "body": 5,
+        "sweetness": 4,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w059",
+      "label": "Wine 59",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 1988,
+        "rating": 93,
+        "price": 16.77,
+        "body": 8,
+        "sweetness": 9,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w060",
+      "label": "Wine 60",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1995,
+        "rating": 75,
+        "price": 33.8,
+        "body": 1,
+        "sweetness": 3,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w061",
+      "label": "Wine 61",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2002,
+        "rating": 88,
+        "price": 50.83,
+        "body": 4,
+        "sweetness": 8,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w062",
+      "label": "Wine 62",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2009,
+        "rating": 70,
+        "price": 67.86,
+        "body": 7,
+        "sweetness": 2,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w063",
+      "label": "Wine 63",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2016,
+        "rating": 83,
+        "price": 84.89,
+        "body": 10,
+        "sweetness": 7,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w064",
+      "label": "Wine 64",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2023,
+        "rating": 96,
+        "price": 101.92,
+        "body": 3,
+        "sweetness": 1,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w065",
+      "label": "Wine 65",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 1985,
+        "rating": 78,
+        "price": 118.95,
+        "body": 6,
+        "sweetness": 6,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w066",
+      "label": "Wine 66",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 1992,
+        "rating": 91,
+        "price": 135.98,
+        "body": 9,
+        "sweetness": 0,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w067",
+      "label": "Wine 67",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1999,
+        "rating": 73,
+        "price": 152.01,
+        "body": 2,
+        "sweetness": 5,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w068",
+      "label": "Wine 68",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2006,
+        "rating": 86,
+        "price": 169.04,
+        "body": 5,
+        "sweetness": 10,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w069",
+      "label": "Wine 69",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 2013,
+        "rating": 99,
+        "price": 186.07,
+        "body": 8,
+        "sweetness": 4,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w070",
+      "label": "Wine 70",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2020,
+        "rating": 81,
+        "price": 203.1,
+        "body": 1,
+        "sweetness": 9,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w071",
+      "label": "Wine 71",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1982,
+        "rating": 94,
+        "price": 220.13,
+        "body": 4,
+        "sweetness": 3,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w072",
+      "label": "Wine 72",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 1989,
+        "rating": 76,
+        "price": 237.16,
+        "body": 7,
+        "sweetness": 8,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w073",
+      "label": "Wine 73",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1996,
+        "rating": 89,
+        "price": 254.19,
+        "body": 10,
+        "sweetness": 2,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w074",
+      "label": "Wine 74",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2003,
+        "rating": 71,
+        "price": 271.22,
+        "body": 3,
+        "sweetness": 7,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w075",
+      "label": "Wine 75",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 2010,
+        "rating": 84,
+        "price": 288.25,
+        "body": 6,
+        "sweetness": 1,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w076",
+      "label": "Wine 76",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2017,
+        "rating": 97,
+        "price": 305.28,
+        "body": 9,
+        "sweetness": 6,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w077",
+      "label": "Wine 77",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2024,
+        "rating": 79,
+        "price": 322.31,
+        "body": 2,
+        "sweetness": 0,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w078",
+      "label": "Wine 78",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 1986,
+        "rating": 92,
+        "price": 339.34,
+        "body": 5,
+        "sweetness": 5,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w079",
+      "label": "Wine 79",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 1993,
+        "rating": 74,
+        "price": 356.37,
+        "body": 8,
+        "sweetness": 10,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w080",
+      "label": "Wine 80",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2000,
+        "rating": 87,
+        "price": 373.4,
+        "body": 1,
+        "sweetness": 4,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w081",
+      "label": "Wine 81",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2007,
+        "rating": 100,
+        "price": 390.43,
+        "body": 4,
+        "sweetness": 9,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w082",
+      "label": "Wine 82",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 2014,
+        "rating": 82,
+        "price": 407.46,
+        "body": 7,
+        "sweetness": 3,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w083",
+      "label": "Wine 83",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2021,
+        "rating": 95,
+        "price": 424.49,
+        "body": 10,
+        "sweetness": 8,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w084",
+      "label": "Wine 84",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1983,
+        "rating": 77,
+        "price": 441.52,
+        "body": 3,
+        "sweetness": 2,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w085",
+      "label": "Wine 85",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 1990,
+        "rating": 90,
+        "price": 458.55,
+        "body": 6,
+        "sweetness": 7,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w086",
+      "label": "Wine 86",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1997,
+        "rating": 72,
+        "price": 475.58,
+        "body": 9,
+        "sweetness": 1,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w087",
+      "label": "Wine 87",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2004,
+        "rating": 85,
+        "price": 492.61,
+        "body": 2,
+        "sweetness": 6,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w088",
+      "label": "Wine 88",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 2011,
+        "rating": 98,
+        "price": 13.64,
+        "body": 5,
+        "sweetness": 0,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w089",
+      "label": "Wine 89",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2018,
+        "rating": 80,
+        "price": 30.67,
+        "body": 8,
+        "sweetness": 5,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w090",
+      "label": "Wine 90",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1980,
+        "rating": 93,
+        "price": 47.7,
+        "body": 1,
+        "sweetness": 10,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w091",
+      "label": "Wine 91",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 1987,
+        "rating": 75,
+        "price": 64.73,
+        "body": 4,
+        "sweetness": 4,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w092",
+      "label": "Wine 92",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 1994,
+        "rating": 88,
+        "price": 81.76,
+        "body": 7,
+        "sweetness": 9,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w093",
+      "label": "Wine 93",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2001,
+        "rating": 70,
+        "price": 98.79,
+        "body": 10,
+        "sweetness": 3,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w094",
+      "label": "Wine 94",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2008,
+        "rating": 83,
+        "price": 115.82,
+        "body": 3,
+        "sweetness": 8,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w095",
+      "label": "Wine 95",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2015,
+        "rating": 96,
+        "price": 132.85,
+        "body": 6,
+        "sweetness": 2,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w096",
+      "label": "Wine 96",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2022,
+        "rating": 78,
+        "price": 149.88,
+        "body": 9,
+        "sweetness": 7,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w097",
+      "label": "Wine 97",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1984,
+        "rating": 91,
+        "price": 166.91,
+        "body": 2,
+        "sweetness": 1,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w098",
+      "label": "Wine 98",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 1991,
+        "rating": 73,
+        "price": 183.94,
+        "body": 5,
+        "sweetness": 6,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w099",
+      "label": "Wine 99",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1998,
+        "rating": 86,
+        "price": 200.97,
+        "body": 8,
+        "sweetness": 0,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w100",
+      "label": "Wine 100",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2005,
+        "rating": 99,
+        "price": 217,
+        "body": 1,
+        "sweetness": 5,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w101",
+      "label": "Wine 101",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 2012,
+        "rating": 81,
+        "price": 234.03,
+        "body": 4,
+        "sweetness": 10,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w102",
+      "label": "Wine 102",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2019,
+        "rating": 94,
+        "price": 251.06,
+        "body": 7,
+        "sweetness": 4,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w103",
+      "label": "Wine 103",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1981,
+        "rating": 76,
+        "price": 268.09,
+        "body": 10,
+        "sweetness": 9,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w104",
+      "label": "Wine 104",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 1988,
+        "rating": 89,
+        "price": 285.12,
+        "body": 3,
+        "sweetness": 3,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w105",
+      "label": "Wine 105",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1995,
+        "rating": 71,
+        "price": 302.15,
+        "body": 6,
+        "sweetness": 8,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w106",
+      "label": "Wine 106",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2002,
+        "rating": 84,
+        "price": 319.18,
+        "body": 9,
+        "sweetness": 2,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w107",
+      "label": "Wine 107",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2009,
+        "rating": 97,
+        "price": 336.21,
+        "body": 2,
+        "sweetness": 7,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w108",
+      "label": "Wine 108",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2016,
+        "rating": 79,
+        "price": 353.24,
+        "body": 5,
+        "sweetness": 1,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w109",
+      "label": "Wine 109",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2023,
+        "rating": 92,
+        "price": 370.27,
+        "body": 8,
+        "sweetness": 6,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w110",
+      "label": "Wine 110",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 1985,
+        "rating": 74,
+        "price": 387.3,
+        "body": 1,
+        "sweetness": 0,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w111",
+      "label": "Wine 111",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 1992,
+        "rating": 87,
+        "price": 404.33,
+        "body": 4,
+        "sweetness": 5,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w112",
+      "label": "Wine 112",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1999,
+        "rating": 100,
+        "price": 421.36,
+        "body": 7,
+        "sweetness": 10,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w113",
+      "label": "Wine 113",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2006,
+        "rating": 82,
+        "price": 438.39,
+        "body": 10,
+        "sweetness": 4,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w114",
+      "label": "Wine 114",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 2013,
+        "rating": 95,
+        "price": 455.42,
+        "body": 3,
+        "sweetness": 9,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w115",
+      "label": "Wine 115",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2020,
+        "rating": 77,
+        "price": 472.45,
+        "body": 6,
+        "sweetness": 3,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w116",
+      "label": "Wine 116",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1982,
+        "rating": 90,
+        "price": 489.48,
+        "body": 9,
+        "sweetness": 8,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w117",
+      "label": "Wine 117",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 1989,
+        "rating": 72,
+        "price": 10.51,
+        "body": 2,
+        "sweetness": 2,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w118",
+      "label": "Wine 118",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1996,
+        "rating": 85,
+        "price": 27.54,
+        "body": 5,
+        "sweetness": 7,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w119",
+      "label": "Wine 119",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2003,
+        "rating": 98,
+        "price": 44.57,
+        "body": 8,
+        "sweetness": 1,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w120",
+      "label": "Wine 120",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 2010,
+        "rating": 80,
+        "price": 61.6,
+        "body": 1,
+        "sweetness": 6,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w121",
+      "label": "Wine 121",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2017,
+        "rating": 93,
+        "price": 78.63,
+        "body": 4,
+        "sweetness": 0,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w122",
+      "label": "Wine 122",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2024,
+        "rating": 75,
+        "price": 95.66,
+        "body": 7,
+        "sweetness": 5,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w123",
+      "label": "Wine 123",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 1986,
+        "rating": 88,
+        "price": 112.69,
+        "body": 10,
+        "sweetness": 10,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w124",
+      "label": "Wine 124",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 1993,
+        "rating": 70,
+        "price": 129.72,
+        "body": 3,
+        "sweetness": 4,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w125",
+      "label": "Wine 125",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2000,
+        "rating": 83,
+        "price": 146.75,
+        "body": 6,
+        "sweetness": 9,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w126",
+      "label": "Wine 126",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2007,
+        "rating": 96,
+        "price": 163.78,
+        "body": 9,
+        "sweetness": 3,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w127",
+      "label": "Wine 127",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 2014,
+        "rating": 78,
+        "price": 180.81,
+        "body": 2,
+        "sweetness": 8,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w128",
+      "label": "Wine 128",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2021,
+        "rating": 91,
+        "price": 197.84,
+        "body": 5,
+        "sweetness": 2,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w129",
+      "label": "Wine 129",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1983,
+        "rating": 73,
+        "price": 214.87,
+        "body": 8,
+        "sweetness": 7,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w130",
+      "label": "Wine 130",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 1990,
+        "rating": 86,
+        "price": 231.9,
+        "body": 1,
+        "sweetness": 1,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w131",
+      "label": "Wine 131",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1997,
+        "rating": 99,
+        "price": 248.93,
+        "body": 4,
+        "sweetness": 6,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w132",
+      "label": "Wine 132",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2004,
+        "rating": 81,
+        "price": 265.96,
+        "body": 7,
+        "sweetness": 0,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w133",
+      "label": "Wine 133",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 2011,
+        "rating": 94,
+        "price": 282.99,
+        "body": 10,
+        "sweetness": 5,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w134",
+      "label": "Wine 134",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2018,
+        "rating": 76,
+        "price": 299.02,
+        "body": 3,
+        "sweetness": 10,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w135",
+      "label": "Wine 135",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1980,
+        "rating": 89,
+        "price": 316.05,
+        "body": 6,
+        "sweetness": 4,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w136",
+      "label": "Wine 136",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 1987,
+        "rating": 71,
+        "price": 333.08,
+        "body": 9,
+        "sweetness": 9,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w137",
+      "label": "Wine 137",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 1994,
+        "rating": 84,
+        "price": 350.11,
+        "body": 2,
+        "sweetness": 3,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w138",
+      "label": "Wine 138",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2001,
+        "rating": 97,
+        "price": 367.14,
+        "body": 5,
+        "sweetness": 8,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w139",
+      "label": "Wine 139",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2008,
+        "rating": 79,
+        "price": 384.17,
+        "body": 8,
+        "sweetness": 2,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w140",
+      "label": "Wine 140",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2015,
+        "rating": 92,
+        "price": 401.2,
+        "body": 1,
+        "sweetness": 7,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w141",
+      "label": "Wine 141",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2022,
+        "rating": 74,
+        "price": 418.23,
+        "body": 4,
+        "sweetness": 1,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w142",
+      "label": "Wine 142",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1984,
+        "rating": 87,
+        "price": 435.26,
+        "body": 7,
+        "sweetness": 6,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w143",
+      "label": "Wine 143",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 1991,
+        "rating": 100,
+        "price": 452.29,
+        "body": 10,
+        "sweetness": 0,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w144",
+      "label": "Wine 144",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1998,
+        "rating": 82,
+        "price": 469.32,
+        "body": 3,
+        "sweetness": 5,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w145",
+      "label": "Wine 145",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2005,
+        "rating": 95,
+        "price": 486.35,
+        "body": 6,
+        "sweetness": 10,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w146",
+      "label": "Wine 146",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 2012,
+        "rating": 77,
+        "price": 7.38,
+        "body": 9,
+        "sweetness": 4,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w147",
+      "label": "Wine 147",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2019,
+        "rating": 90,
+        "price": 24.41,
+        "body": 2,
+        "sweetness": 9,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w148",
+      "label": "Wine 148",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1981,
+        "rating": 72,
+        "price": 41.44,
+        "body": 5,
+        "sweetness": 3,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w149",
+      "label": "Wine 149",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 1988,
+        "rating": 85,
+        "price": 58.47,
+        "body": 8,
+        "sweetness": 8,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w150",
+      "label": "Wine 150",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1995,
+        "rating": 98,
+        "price": 75.5,
+        "body": 1,
+        "sweetness": 2,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w151",
+      "label": "Wine 151",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2002,
+        "rating": 80,
+        "price": 92.53,
+        "body": 4,
+        "sweetness": 7,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w152",
+      "label": "Wine 152",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2009,
+        "rating": 93,
+        "price": 109.56,
+        "body": 7,
+        "sweetness": 1,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w153",
+      "label": "Wine 153",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2016,
+        "rating": 75,
+        "price": 126.59,
+        "body": 10,
+        "sweetness": 6,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w154",
+      "label": "Wine 154",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2023,
+        "rating": 88,
+        "price": 143.62,
+        "body": 3,
+        "sweetness": 0,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w155",
+      "label": "Wine 155",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 1985,
+        "rating": 70,
+        "price": 160.65,
+        "body": 6,
+        "sweetness": 5,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w156",
+      "label": "Wine 156",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 1992,
+        "rating": 83,
+        "price": 177.68,
+        "body": 9,
+        "sweetness": 10,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w157",
+      "label": "Wine 157",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1999,
+        "rating": 96,
+        "price": 194.71,
+        "body": 2,
+        "sweetness": 4,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w158",
+      "label": "Wine 158",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2006,
+        "rating": 78,
+        "price": 211.74,
+        "body": 5,
+        "sweetness": 9,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w159",
+      "label": "Wine 159",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 2013,
+        "rating": 91,
+        "price": 228.77,
+        "body": 8,
+        "sweetness": 3,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w160",
+      "label": "Wine 160",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2020,
+        "rating": 73,
+        "price": 245.8,
+        "body": 1,
+        "sweetness": 8,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w161",
+      "label": "Wine 161",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1982,
+        "rating": 86,
+        "price": 262.83,
+        "body": 4,
+        "sweetness": 2,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w162",
+      "label": "Wine 162",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 1989,
+        "rating": 99,
+        "price": 279.86,
+        "body": 7,
+        "sweetness": 7,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w163",
+      "label": "Wine 163",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1996,
+        "rating": 81,
+        "price": 296.89,
+        "body": 10,
+        "sweetness": 1,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w164",
+      "label": "Wine 164",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2003,
+        "rating": 94,
+        "price": 313.92,
+        "body": 3,
+        "sweetness": 6,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w165",
+      "label": "Wine 165",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 2010,
+        "rating": 76,
+        "price": 330.95,
+        "body": 6,
+        "sweetness": 0,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w166",
+      "label": "Wine 166",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2017,
+        "rating": 89,
+        "price": 347.98,
+        "body": 9,
+        "sweetness": 5,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w167",
+      "label": "Wine 167",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2024,
+        "rating": 71,
+        "price": 364.01,
+        "body": 2,
+        "sweetness": 10,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w168",
+      "label": "Wine 168",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 1986,
+        "rating": 84,
+        "price": 381.04,
+        "body": 5,
+        "sweetness": 4,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w169",
+      "label": "Wine 169",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 1993,
+        "rating": 97,
+        "price": 398.07,
+        "body": 8,
+        "sweetness": 9,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w170",
+      "label": "Wine 170",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2000,
+        "rating": 79,
+        "price": 415.1,
+        "body": 1,
+        "sweetness": 3,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w171",
+      "label": "Wine 171",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2007,
+        "rating": 92,
+        "price": 432.13,
+        "body": 4,
+        "sweetness": 8,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w172",
+      "label": "Wine 172",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 2014,
+        "rating": 74,
+        "price": 449.16,
+        "body": 7,
+        "sweetness": 2,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w173",
+      "label": "Wine 173",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 2021,
+        "rating": 87,
+        "price": 466.19,
+        "body": 10,
+        "sweetness": 7,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w174",
+      "label": "Wine 174",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1983,
+        "rating": 100,
+        "price": 483.22,
+        "body": 3,
+        "sweetness": 1,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w175",
+      "label": "Wine 175",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 1990,
+        "rating": 82,
+        "price": 500.25,
+        "body": 6,
+        "sweetness": 6,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w176",
+      "label": "Wine 176",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 1997,
+        "rating": 95,
+        "price": 21.28,
+        "body": 9,
+        "sweetness": 0,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w177",
+      "label": "Wine 177",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2004,
+        "rating": 77,
+        "price": 38.31,
+        "body": 2,
+        "sweetness": 5,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w178",
+      "label": "Wine 178",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 2011,
+        "rating": 90,
+        "price": 55.34,
+        "body": 5,
+        "sweetness": 10,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w179",
+      "label": "Wine 179",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 2018,
+        "rating": 72,
+        "price": 72.37,
+        "body": 8,
+        "sweetness": 4,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w180",
+      "label": "Wine 180",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1980,
+        "rating": 85,
+        "price": 89.4,
+        "body": 1,
+        "sweetness": 9,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w181",
+      "label": "Wine 181",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 1987,
+        "rating": 98,
+        "price": 106.43,
+        "body": 4,
+        "sweetness": 3,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w182",
+      "label": "Wine 182",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 1994,
+        "rating": 80,
+        "price": 123.46,
+        "body": 7,
+        "sweetness": 8,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w183",
+      "label": "Wine 183",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2001,
+        "rating": 93,
+        "price": 140.49,
+        "body": 10,
+        "sweetness": 2,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w184",
+      "label": "Wine 184",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2008,
+        "rating": 75,
+        "price": 157.52,
+        "body": 3,
+        "sweetness": 7,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w185",
+      "label": "Wine 185",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 2015,
+        "rating": 88,
+        "price": 174.55,
+        "body": 6,
+        "sweetness": 1,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w186",
+      "label": "Wine 186",
+      "attributes": {
+        "variety": "Sangiovese",
+        "region": "Burgundy",
+        "vintage": 2022,
+        "rating": 70,
+        "price": 191.58,
+        "body": 9,
+        "sweetness": 6,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w187",
+      "label": "Wine 187",
+      "attributes": {
+        "variety": "Malbec",
+        "region": "Barossa Valley",
+        "vintage": 1984,
+        "rating": 83,
+        "price": 208.61,
+        "body": 2,
+        "sweetness": 0,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w188",
+      "label": "Wine 188",
+      "attributes": {
+        "variety": "Tempranillo",
+        "region": "Douro",
+        "vintage": 1991,
+        "rating": 96,
+        "price": 225.64,
+        "body": 5,
+        "sweetness": 5,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w189",
+      "label": "Wine 189",
+      "attributes": {
+        "variety": "Chardonnay",
+        "region": "Loire",
+        "vintage": 1998,
+        "rating": 78,
+        "price": 242.67,
+        "body": 8,
+        "sweetness": 10,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w190",
+      "label": "Wine 190",
+      "attributes": {
+        "variety": "Sauvignon Blanc",
+        "region": "Alsace",
+        "vintage": 2005,
+        "rating": 91,
+        "price": 259.7,
+        "body": 1,
+        "sweetness": 4,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w191",
+      "label": "Wine 191",
+      "attributes": {
+        "variety": "Riesling",
+        "region": "Piedmont",
+        "vintage": 2012,
+        "rating": 73,
+        "price": 276.73,
+        "body": 4,
+        "sweetness": 9,
+        "acidity": 2,
+        "tannin": 3,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w192",
+      "label": "Wine 192",
+      "attributes": {
+        "variety": "Pinot Grigio",
+        "region": "Veneto",
+        "vintage": 2019,
+        "rating": 86,
+        "price": 293.76,
+        "body": 7,
+        "sweetness": 3,
+        "acidity": 3,
+        "tannin": 5,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w193",
+      "label": "Wine 193",
+      "attributes": {
+        "variety": "Gewurztraminer",
+        "region": "Oregon",
+        "vintage": 1981,
+        "rating": 99,
+        "price": 310.79,
+        "body": 10,
+        "sweetness": 8,
+        "acidity": 4,
+        "tannin": 7,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w194",
+      "label": "Wine 194",
+      "attributes": {
+        "variety": "Viognier",
+        "region": "Marlborough",
+        "vintage": 1988,
+        "rating": 81,
+        "price": 327.82,
+        "body": 3,
+        "sweetness": 2,
+        "acidity": 5,
+        "tannin": 9,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w195",
+      "label": "Wine 195",
+      "attributes": {
+        "variety": "Moscato",
+        "region": "Central Otago",
+        "vintage": 1995,
+        "rating": 94,
+        "price": 344.85,
+        "body": 6,
+        "sweetness": 7,
+        "acidity": 6,
+        "tannin": 1,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w196",
+      "label": "Wine 196",
+      "attributes": {
+        "variety": "Cabernet Sauvignon",
+        "region": "Bordeaux",
+        "vintage": 2002,
+        "rating": 76,
+        "price": 361.88,
+        "body": 9,
+        "sweetness": 1,
+        "acidity": 7,
+        "tannin": 3,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w197",
+      "label": "Wine 197",
+      "attributes": {
+        "variety": "Merlot",
+        "region": "Napa Valley",
+        "vintage": 2009,
+        "rating": 89,
+        "price": 378.91,
+        "body": 2,
+        "sweetness": 6,
+        "acidity": 8,
+        "tannin": 5,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w198",
+      "label": "Wine 198",
+      "attributes": {
+        "variety": "Pinot Noir",
+        "region": "Tuscany",
+        "vintage": 2016,
+        "rating": 71,
+        "price": 395.94,
+        "body": 5,
+        "sweetness": 0,
+        "acidity": 9,
+        "tannin": 7,
+        "alcohol": 9
+      }
+    },
+    {
+      "id": "w199",
+      "label": "Wine 199",
+      "attributes": {
+        "variety": "Syrah",
+        "region": "Rioja",
+        "vintage": 2023,
+        "rating": 84,
+        "price": 412.97,
+        "body": 8,
+        "sweetness": 5,
+        "acidity": 10,
+        "tannin": 9,
+        "alcohol": 13
+      }
+    },
+    {
+      "id": "w200",
+      "label": "Wine 200",
+      "attributes": {
+        "variety": "Zinfandel",
+        "region": "Mendoza",
+        "vintage": 1985,
+        "rating": 97,
+        "price": 429,
+        "body": 1,
+        "sweetness": 10,
+        "acidity": 1,
+        "tannin": 1,
+        "alcohol": 9
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "w001",
+      "target": "w002",
+      "weight": 1
+    },
+    {
+      "source": "w001",
+      "target": "w006",
+      "weight": 0.6
+    },
+    {
+      "source": "w001",
+      "target": "w012",
+      "weight": 0.6
+    },
+    {
+      "source": "w002",
+      "target": "w003",
+      "weight": 1
+    },
+    {
+      "source": "w002",
+      "target": "w007",
+      "weight": 0.7
+    },
+    {
+      "source": "w002",
+      "target": "w013",
+      "weight": 0.7
+    },
+    {
+      "source": "w003",
+      "target": "w004",
+      "weight": 1
+    },
+    {
+      "source": "w003",
+      "target": "w008",
+      "weight": 0.8
+    },
+    {
+      "source": "w003",
+      "target": "w014",
+      "weight": 0.8
+    },
+    {
+      "source": "w004",
+      "target": "w005",
+      "weight": 1
+    },
+    {
+      "source": "w004",
+      "target": "w009",
+      "weight": 0.9
+    },
+    {
+      "source": "w004",
+      "target": "w015",
+      "weight": 0.9
+    },
+    {
+      "source": "w005",
+      "target": "w006",
+      "weight": 1
+    },
+    {
+      "source": "w005",
+      "target": "w010",
+      "weight": 0.5
+    },
+    {
+      "source": "w005",
+      "target": "w016",
+      "weight": 1
+    },
+    {
+      "source": "w006",
+      "target": "w007",
+      "weight": 1
+    },
+    {
+      "source": "w006",
+      "target": "w011",
+      "weight": 0.6
+    },
+    {
+      "source": "w006",
+      "target": "w017",
+      "weight": 1.1
+    },
+    {
+      "source": "w007",
+      "target": "w008",
+      "weight": 1
+    },
+    {
+      "source": "w007",
+      "target": "w012",
+      "weight": 0.7
+    },
+    {
+      "source": "w007",
+      "target": "w018",
+      "weight": 0.5
+    },
+    {
+      "source": "w008",
+      "target": "w009",
+      "weight": 1
+    },
+    {
+      "source": "w008",
+      "target": "w013",
+      "weight": 0.8
+    },
+    {
+      "source": "w008",
+      "target": "w019",
+      "weight": 0.6
+    },
+    {
+      "source": "w009",
+      "target": "w010",
+      "weight": 1
+    },
+    {
+      "source": "w009",
+      "target": "w014",
+      "weight": 0.9
+    },
+    {
+      "source": "w009",
+      "target": "w020",
+      "weight": 0.7
+    },
+    {
+      "source": "w010",
+      "target": "w011",
+      "weight": 1
+    },
+    {
+      "source": "w010",
+      "target": "w015",
+      "weight": 0.5
+    },
+    {
+      "source": "w010",
+      "target": "w021",
+      "weight": 0.8
+    },
+    {
+      "source": "w011",
+      "target": "w012",
+      "weight": 1
+    },
+    {
+      "source": "w011",
+      "target": "w016",
+      "weight": 0.6
+    },
+    {
+      "source": "w011",
+      "target": "w022",
+      "weight": 0.9
+    },
+    {
+      "source": "w012",
+      "target": "w013",
+      "weight": 1
+    },
+    {
+      "source": "w012",
+      "target": "w017",
+      "weight": 0.7
+    },
+    {
+      "source": "w012",
+      "target": "w023",
+      "weight": 1
+    },
+    {
+      "source": "w013",
+      "target": "w014",
+      "weight": 1
+    },
+    {
+      "source": "w013",
+      "target": "w018",
+      "weight": 0.8
+    },
+    {
+      "source": "w013",
+      "target": "w024",
+      "weight": 1.1
+    },
+    {
+      "source": "w014",
+      "target": "w015",
+      "weight": 1
+    },
+    {
+      "source": "w014",
+      "target": "w019",
+      "weight": 0.9
+    },
+    {
+      "source": "w014",
+      "target": "w025",
+      "weight": 0.5
+    },
+    {
+      "source": "w015",
+      "target": "w016",
+      "weight": 1
+    },
+    {
+      "source": "w015",
+      "target": "w020",
+      "weight": 0.5
+    },
+    {
+      "source": "w015",
+      "target": "w026",
+      "weight": 0.6
+    },
+    {
+      "source": "w016",
+      "target": "w017",
+      "weight": 1
+    },
+    {
+      "source": "w016",
+      "target": "w021",
+      "weight": 0.6
+    },
+    {
+      "source": "w016",
+      "target": "w027",
+      "weight": 0.7
+    },
+    {
+      "source": "w017",
+      "target": "w018",
+      "weight": 1
+    },
+    {
+      "source": "w017",
+      "target": "w022",
+      "weight": 0.7
+    },
+    {
+      "source": "w017",
+      "target": "w028",
+      "weight": 0.8
+    },
+    {
+      "source": "w018",
+      "target": "w019",
+      "weight": 1
+    },
+    {
+      "source": "w018",
+      "target": "w023",
+      "weight": 0.8
+    },
+    {
+      "source": "w018",
+      "target": "w029",
+      "weight": 0.9
+    },
+    {
+      "source": "w019",
+      "target": "w020",
+      "weight": 1
+    },
+    {
+      "source": "w019",
+      "target": "w024",
+      "weight": 0.9
+    },
+    {
+      "source": "w019",
+      "target": "w030",
+      "weight": 1
+    },
+    {
+      "source": "w020",
+      "target": "w021",
+      "weight": 1
+    },
+    {
+      "source": "w020",
+      "target": "w025",
+      "weight": 0.5
+    },
+    {
+      "source": "w020",
+      "target": "w031",
+      "weight": 1.1
+    },
+    {
+      "source": "w021",
+      "target": "w022",
+      "weight": 1
+    },
+    {
+      "source": "w021",
+      "target": "w026",
+      "weight": 0.6
+    },
+    {
+      "source": "w021",
+      "target": "w032",
+      "weight": 0.5
+    },
+    {
+      "source": "w022",
+      "target": "w023",
+      "weight": 1
+    },
+    {
+      "source": "w022",
+      "target": "w027",
+      "weight": 0.7
+    },
+    {
+      "source": "w022",
+      "target": "w033",
+      "weight": 0.6
+    },
+    {
+      "source": "w023",
+      "target": "w024",
+      "weight": 1
+    },
+    {
+      "source": "w023",
+      "target": "w028",
+      "weight": 0.8
+    },
+    {
+      "source": "w023",
+      "target": "w034",
+      "weight": 0.7
+    },
+    {
+      "source": "w024",
+      "target": "w025",
+      "weight": 1
+    },
+    {
+      "source": "w024",
+      "target": "w029",
+      "weight": 0.9
+    },
+    {
+      "source": "w024",
+      "target": "w035",
+      "weight": 0.8
+    },
+    {
+      "source": "w025",
+      "target": "w026",
+      "weight": 1
+    },
+    {
+      "source": "w025",
+      "target": "w030",
+      "weight": 0.5
+    },
+    {
+      "source": "w025",
+      "target": "w036",
+      "weight": 0.9
+    },
+    {
+      "source": "w026",
+      "target": "w027",
+      "weight": 1
+    },
+    {
+      "source": "w026",
+      "target": "w031",
+      "weight": 0.6
+    },
+    {
+      "source": "w026",
+      "target": "w037",
+      "weight": 1
+    },
+    {
+      "source": "w027",
+      "target": "w028",
+      "weight": 1
+    },
+    {
+      "source": "w027",
+      "target": "w032",
+      "weight": 0.7
+    },
+    {
+      "source": "w027",
+      "target": "w038",
+      "weight": 1.1
+    },
+    {
+      "source": "w028",
+      "target": "w029",
+      "weight": 1
+    },
+    {
+      "source": "w028",
+      "target": "w033",
+      "weight": 0.8
+    },
+    {
+      "source": "w028",
+      "target": "w039",
+      "weight": 0.5
+    },
+    {
+      "source": "w029",
+      "target": "w030",
+      "weight": 1
+    },
+    {
+      "source": "w029",
+      "target": "w034",
+      "weight": 0.9
+    },
+    {
+      "source": "w029",
+      "target": "w040",
+      "weight": 0.6
+    },
+    {
+      "source": "w030",
+      "target": "w031",
+      "weight": 1
+    },
+    {
+      "source": "w030",
+      "target": "w035",
+      "weight": 0.5
+    },
+    {
+      "source": "w030",
+      "target": "w041",
+      "weight": 0.7
+    },
+    {
+      "source": "w031",
+      "target": "w032",
+      "weight": 1
+    },
+    {
+      "source": "w031",
+      "target": "w036",
+      "weight": 0.6
+    },
+    {
+      "source": "w031",
+      "target": "w042",
+      "weight": 0.8
+    },
+    {
+      "source": "w032",
+      "target": "w033",
+      "weight": 1
+    },
+    {
+      "source": "w032",
+      "target": "w037",
+      "weight": 0.7
+    },
+    {
+      "source": "w032",
+      "target": "w043",
+      "weight": 0.9
+    },
+    {
+      "source": "w033",
+      "target": "w034",
+      "weight": 1
+    },
+    {
+      "source": "w033",
+      "target": "w038",
+      "weight": 0.8
+    },
+    {
+      "source": "w033",
+      "target": "w044",
+      "weight": 1
+    },
+    {
+      "source": "w034",
+      "target": "w035",
+      "weight": 1
+    },
+    {
+      "source": "w034",
+      "target": "w039",
+      "weight": 0.9
+    },
+    {
+      "source": "w034",
+      "target": "w045",
+      "weight": 1.1
+    },
+    {
+      "source": "w035",
+      "target": "w036",
+      "weight": 1
+    },
+    {
+      "source": "w035",
+      "target": "w040",
+      "weight": 0.5
+    },
+    {
+      "source": "w035",
+      "target": "w046",
+      "weight": 0.5
+    },
+    {
+      "source": "w036",
+      "target": "w037",
+      "weight": 1
+    },
+    {
+      "source": "w036",
+      "target": "w041",
+      "weight": 0.6
+    },
+    {
+      "source": "w036",
+      "target": "w047",
+      "weight": 0.6
+    },
+    {
+      "source": "w037",
+      "target": "w038",
+      "weight": 1
+    },
+    {
+      "source": "w037",
+      "target": "w042",
+      "weight": 0.7
+    },
+    {
+      "source": "w037",
+      "target": "w048",
+      "weight": 0.7
+    },
+    {
+      "source": "w038",
+      "target": "w039",
+      "weight": 1
+    },
+    {
+      "source": "w038",
+      "target": "w043",
+      "weight": 0.8
+    },
+    {
+      "source": "w038",
+      "target": "w049",
+      "weight": 0.8
+    },
+    {
+      "source": "w039",
+      "target": "w040",
+      "weight": 1
+    },
+    {
+      "source": "w039",
+      "target": "w044",
+      "weight": 0.9
+    },
+    {
+      "source": "w039",
+      "target": "w050",
+      "weight": 0.9
+    },
+    {
+      "source": "w040",
+      "target": "w041",
+      "weight": 1
+    },
+    {
+      "source": "w040",
+      "target": "w045",
+      "weight": 0.5
+    },
+    {
+      "source": "w040",
+      "target": "w051",
+      "weight": 1
+    },
+    {
+      "source": "w041",
+      "target": "w042",
+      "weight": 1
+    },
+    {
+      "source": "w041",
+      "target": "w046",
+      "weight": 0.6
+    },
+    {
+      "source": "w041",
+      "target": "w052",
+      "weight": 1.1
+    },
+    {
+      "source": "w042",
+      "target": "w043",
+      "weight": 1
+    },
+    {
+      "source": "w042",
+      "target": "w047",
+      "weight": 0.7
+    },
+    {
+      "source": "w042",
+      "target": "w053",
+      "weight": 0.5
+    },
+    {
+      "source": "w043",
+      "target": "w044",
+      "weight": 1
+    },
+    {
+      "source": "w043",
+      "target": "w048",
+      "weight": 0.8
+    },
+    {
+      "source": "w043",
+      "target": "w054",
+      "weight": 0.6
+    },
+    {
+      "source": "w044",
+      "target": "w045",
+      "weight": 1
+    },
+    {
+      "source": "w044",
+      "target": "w049",
+      "weight": 0.9
+    },
+    {
+      "source": "w044",
+      "target": "w055",
+      "weight": 0.7
+    },
+    {
+      "source": "w045",
+      "target": "w046",
+      "weight": 1
+    },
+    {
+      "source": "w045",
+      "target": "w050",
+      "weight": 0.5
+    },
+    {
+      "source": "w045",
+      "target": "w056",
+      "weight": 0.8
+    },
+    {
+      "source": "w046",
+      "target": "w047",
+      "weight": 1
+    },
+    {
+      "source": "w046",
+      "target": "w051",
+      "weight": 0.6
+    },
+    {
+      "source": "w046",
+      "target": "w057",
+      "weight": 0.9
+    },
+    {
+      "source": "w047",
+      "target": "w048",
+      "weight": 1
+    },
+    {
+      "source": "w047",
+      "target": "w052",
+      "weight": 0.7
+    },
+    {
+      "source": "w047",
+      "target": "w058",
+      "weight": 1
+    },
+    {
+      "source": "w048",
+      "target": "w049",
+      "weight": 1
+    },
+    {
+      "source": "w048",
+      "target": "w053",
+      "weight": 0.8
+    },
+    {
+      "source": "w048",
+      "target": "w059",
+      "weight": 1.1
+    },
+    {
+      "source": "w049",
+      "target": "w050",
+      "weight": 1
+    },
+    {
+      "source": "w049",
+      "target": "w054",
+      "weight": 0.9
+    },
+    {
+      "source": "w049",
+      "target": "w060",
+      "weight": 0.5
+    },
+    {
+      "source": "w050",
+      "target": "w051",
+      "weight": 1
+    },
+    {
+      "source": "w050",
+      "target": "w055",
+      "weight": 0.5
+    },
+    {
+      "source": "w050",
+      "target": "w061",
+      "weight": 0.6
+    },
+    {
+      "source": "w051",
+      "target": "w052",
+      "weight": 1
+    },
+    {
+      "source": "w051",
+      "target": "w056",
+      "weight": 0.6
+    },
+    {
+      "source": "w051",
+      "target": "w062",
+      "weight": 0.7
+    },
+    {
+      "source": "w052",
+      "target": "w053",
+      "weight": 1
+    },
+    {
+      "source": "w052",
+      "target": "w057",
+      "weight": 0.7
+    },
+    {
+      "source": "w052",
+      "target": "w063",
+      "weight": 0.8
+    },
+    {
+      "source": "w053",
+      "target": "w054",
+      "weight": 1
+    },
+    {
+      "source": "w053",
+      "target": "w058",
+      "weight": 0.8
+    },
+    {
+      "source": "w053",
+      "target": "w064",
+      "weight": 0.9
+    },
+    {
+      "source": "w054",
+      "target": "w055",
+      "weight": 1
+    },
+    {
+      "source": "w054",
+      "target": "w059",
+      "weight": 0.9
+    },
+    {
+      "source": "w054",
+      "target": "w065",
+      "weight": 1
+    },
+    {
+      "source": "w055",
+      "target": "w056",
+      "weight": 1
+    },
+    {
+      "source": "w055",
+      "target": "w060",
+      "weight": 0.5
+    },
+    {
+      "source": "w055",
+      "target": "w066",
+      "weight": 1.1
+    },
+    {
+      "source": "w056",
+      "target": "w057",
+      "weight": 1
+    },
+    {
+      "source": "w056",
+      "target": "w061",
+      "weight": 0.6
+    },
+    {
+      "source": "w056",
+      "target": "w067",
+      "weight": 0.5
+    },
+    {
+      "source": "w057",
+      "target": "w058",
+      "weight": 1
+    },
+    {
+      "source": "w057",
+      "target": "w062",
+      "weight": 0.7
+    },
+    {
+      "source": "w057",
+      "target": "w068",
+      "weight": 0.6
+    },
+    {
+      "source": "w058",
+      "target": "w059",
+      "weight": 1
+    },
+    {
+      "source": "w058",
+      "target": "w063",
+      "weight": 0.8
+    },
+    {
+      "source": "w058",
+      "target": "w069",
+      "weight": 0.7
+    },
+    {
+      "source": "w059",
+      "target": "w060",
+      "weight": 1
+    },
+    {
+      "source": "w059",
+      "target": "w064",
+      "weight": 0.9
+    },
+    {
+      "source": "w059",
+      "target": "w070",
+      "weight": 0.8
+    },
+    {
+      "source": "w060",
+      "target": "w061",
+      "weight": 1
+    },
+    {
+      "source": "w060",
+      "target": "w065",
+      "weight": 0.5
+    },
+    {
+      "source": "w060",
+      "target": "w071",
+      "weight": 0.9
+    },
+    {
+      "source": "w061",
+      "target": "w062",
+      "weight": 1
+    },
+    {
+      "source": "w061",
+      "target": "w066",
+      "weight": 0.6
+    },
+    {
+      "source": "w061",
+      "target": "w072",
+      "weight": 1
+    },
+    {
+      "source": "w062",
+      "target": "w063",
+      "weight": 1
+    },
+    {
+      "source": "w062",
+      "target": "w067",
+      "weight": 0.7
+    },
+    {
+      "source": "w062",
+      "target": "w073",
+      "weight": 1.1
+    },
+    {
+      "source": "w063",
+      "target": "w064",
+      "weight": 1
+    },
+    {
+      "source": "w063",
+      "target": "w068",
+      "weight": 0.8
+    },
+    {
+      "source": "w063",
+      "target": "w074",
+      "weight": 0.5
+    },
+    {
+      "source": "w064",
+      "target": "w065",
+      "weight": 1
+    },
+    {
+      "source": "w064",
+      "target": "w069",
+      "weight": 0.9
+    },
+    {
+      "source": "w064",
+      "target": "w075",
+      "weight": 0.6
+    },
+    {
+      "source": "w065",
+      "target": "w066",
+      "weight": 1
+    },
+    {
+      "source": "w065",
+      "target": "w070",
+      "weight": 0.5
+    },
+    {
+      "source": "w065",
+      "target": "w076",
+      "weight": 0.7
+    },
+    {
+      "source": "w066",
+      "target": "w067",
+      "weight": 1
+    },
+    {
+      "source": "w066",
+      "target": "w071",
+      "weight": 0.6
+    },
+    {
+      "source": "w066",
+      "target": "w077",
+      "weight": 0.8
+    },
+    {
+      "source": "w067",
+      "target": "w068",
+      "weight": 1
+    },
+    {
+      "source": "w067",
+      "target": "w072",
+      "weight": 0.7
+    },
+    {
+      "source": "w067",
+      "target": "w078",
+      "weight": 0.9
+    },
+    {
+      "source": "w068",
+      "target": "w069",
+      "weight": 1
+    },
+    {
+      "source": "w068",
+      "target": "w073",
+      "weight": 0.8
+    },
+    {
+      "source": "w068",
+      "target": "w079",
+      "weight": 1
+    },
+    {
+      "source": "w069",
+      "target": "w070",
+      "weight": 1
+    },
+    {
+      "source": "w069",
+      "target": "w074",
+      "weight": 0.9
+    },
+    {
+      "source": "w069",
+      "target": "w080",
+      "weight": 1.1
+    },
+    {
+      "source": "w070",
+      "target": "w071",
+      "weight": 1
+    },
+    {
+      "source": "w070",
+      "target": "w075",
+      "weight": 0.5
+    },
+    {
+      "source": "w070",
+      "target": "w081",
+      "weight": 0.5
+    },
+    {
+      "source": "w071",
+      "target": "w072",
+      "weight": 1
+    },
+    {
+      "source": "w071",
+      "target": "w076",
+      "weight": 0.6
+    },
+    {
+      "source": "w071",
+      "target": "w082",
+      "weight": 0.6
+    },
+    {
+      "source": "w072",
+      "target": "w073",
+      "weight": 1
+    },
+    {
+      "source": "w072",
+      "target": "w077",
+      "weight": 0.7
+    },
+    {
+      "source": "w072",
+      "target": "w083",
+      "weight": 0.7
+    },
+    {
+      "source": "w073",
+      "target": "w074",
+      "weight": 1
+    },
+    {
+      "source": "w073",
+      "target": "w078",
+      "weight": 0.8
+    },
+    {
+      "source": "w073",
+      "target": "w084",
+      "weight": 0.8
+    },
+    {
+      "source": "w074",
+      "target": "w075",
+      "weight": 1
+    },
+    {
+      "source": "w074",
+      "target": "w079",
+      "weight": 0.9
+    },
+    {
+      "source": "w074",
+      "target": "w085",
+      "weight": 0.9
+    },
+    {
+      "source": "w075",
+      "target": "w076",
+      "weight": 1
+    },
+    {
+      "source": "w075",
+      "target": "w080",
+      "weight": 0.5
+    },
+    {
+      "source": "w075",
+      "target": "w086",
+      "weight": 1
+    },
+    {
+      "source": "w076",
+      "target": "w077",
+      "weight": 1
+    },
+    {
+      "source": "w076",
+      "target": "w081",
+      "weight": 0.6
+    },
+    {
+      "source": "w076",
+      "target": "w087",
+      "weight": 1.1
+    },
+    {
+      "source": "w077",
+      "target": "w078",
+      "weight": 1
+    },
+    {
+      "source": "w077",
+      "target": "w082",
+      "weight": 0.7
+    },
+    {
+      "source": "w077",
+      "target": "w088",
+      "weight": 0.5
+    },
+    {
+      "source": "w078",
+      "target": "w079",
+      "weight": 1
+    },
+    {
+      "source": "w078",
+      "target": "w083",
+      "weight": 0.8
+    },
+    {
+      "source": "w078",
+      "target": "w089",
+      "weight": 0.6
+    },
+    {
+      "source": "w079",
+      "target": "w080",
+      "weight": 1
+    },
+    {
+      "source": "w079",
+      "target": "w084",
+      "weight": 0.9
+    },
+    {
+      "source": "w079",
+      "target": "w090",
+      "weight": 0.7
+    },
+    {
+      "source": "w080",
+      "target": "w081",
+      "weight": 1
+    },
+    {
+      "source": "w080",
+      "target": "w085",
+      "weight": 0.5
+    },
+    {
+      "source": "w080",
+      "target": "w091",
+      "weight": 0.8
+    },
+    {
+      "source": "w081",
+      "target": "w082",
+      "weight": 1
+    },
+    {
+      "source": "w081",
+      "target": "w086",
+      "weight": 0.6
+    },
+    {
+      "source": "w081",
+      "target": "w092",
+      "weight": 0.9
+    },
+    {
+      "source": "w082",
+      "target": "w083",
+      "weight": 1
+    },
+    {
+      "source": "w082",
+      "target": "w087",
+      "weight": 0.7
+    },
+    {
+      "source": "w082",
+      "target": "w093",
+      "weight": 1
+    },
+    {
+      "source": "w083",
+      "target": "w084",
+      "weight": 1
+    },
+    {
+      "source": "w083",
+      "target": "w088",
+      "weight": 0.8
+    },
+    {
+      "source": "w083",
+      "target": "w094",
+      "weight": 1.1
+    },
+    {
+      "source": "w084",
+      "target": "w085",
+      "weight": 1
+    },
+    {
+      "source": "w084",
+      "target": "w089",
+      "weight": 0.9
+    },
+    {
+      "source": "w084",
+      "target": "w095",
+      "weight": 0.5
+    },
+    {
+      "source": "w085",
+      "target": "w086",
+      "weight": 1
+    },
+    {
+      "source": "w085",
+      "target": "w090",
+      "weight": 0.5
+    },
+    {
+      "source": "w085",
+      "target": "w096",
+      "weight": 0.6
+    },
+    {
+      "source": "w086",
+      "target": "w087",
+      "weight": 1
+    },
+    {
+      "source": "w086",
+      "target": "w091",
+      "weight": 0.6
+    },
+    {
+      "source": "w086",
+      "target": "w097",
+      "weight": 0.7
+    },
+    {
+      "source": "w087",
+      "target": "w088",
+      "weight": 1
+    },
+    {
+      "source": "w087",
+      "target": "w092",
+      "weight": 0.7
+    },
+    {
+      "source": "w087",
+      "target": "w098",
+      "weight": 0.8
+    },
+    {
+      "source": "w088",
+      "target": "w089",
+      "weight": 1
+    },
+    {
+      "source": "w088",
+      "target": "w093",
+      "weight": 0.8
+    },
+    {
+      "source": "w088",
+      "target": "w099",
+      "weight": 0.9
+    },
+    {
+      "source": "w089",
+      "target": "w090",
+      "weight": 1
+    },
+    {
+      "source": "w089",
+      "target": "w094",
+      "weight": 0.9
+    },
+    {
+      "source": "w089",
+      "target": "w100",
+      "weight": 1
+    },
+    {
+      "source": "w090",
+      "target": "w091",
+      "weight": 1
+    },
+    {
+      "source": "w090",
+      "target": "w095",
+      "weight": 0.5
+    },
+    {
+      "source": "w090",
+      "target": "w101",
+      "weight": 1.1
+    },
+    {
+      "source": "w091",
+      "target": "w092",
+      "weight": 1
+    },
+    {
+      "source": "w091",
+      "target": "w096",
+      "weight": 0.6
+    },
+    {
+      "source": "w091",
+      "target": "w102",
+      "weight": 0.5
+    },
+    {
+      "source": "w092",
+      "target": "w093",
+      "weight": 1
+    },
+    {
+      "source": "w092",
+      "target": "w097",
+      "weight": 0.7
+    },
+    {
+      "source": "w092",
+      "target": "w103",
+      "weight": 0.6
+    },
+    {
+      "source": "w093",
+      "target": "w094",
+      "weight": 1
+    },
+    {
+      "source": "w093",
+      "target": "w098",
+      "weight": 0.8
+    },
+    {
+      "source": "w093",
+      "target": "w104",
+      "weight": 0.7
+    },
+    {
+      "source": "w094",
+      "target": "w095",
+      "weight": 1
+    },
+    {
+      "source": "w094",
+      "target": "w099",
+      "weight": 0.9
+    },
+    {
+      "source": "w094",
+      "target": "w105",
+      "weight": 0.8
+    },
+    {
+      "source": "w095",
+      "target": "w096",
+      "weight": 1
+    },
+    {
+      "source": "w095",
+      "target": "w100",
+      "weight": 0.5
+    },
+    {
+      "source": "w095",
+      "target": "w106",
+      "weight": 0.9
+    },
+    {
+      "source": "w096",
+      "target": "w097",
+      "weight": 1
+    },
+    {
+      "source": "w096",
+      "target": "w101",
+      "weight": 0.6
+    },
+    {
+      "source": "w096",
+      "target": "w107",
+      "weight": 1
+    },
+    {
+      "source": "w097",
+      "target": "w098",
+      "weight": 1
+    },
+    {
+      "source": "w097",
+      "target": "w102",
+      "weight": 0.7
+    },
+    {
+      "source": "w097",
+      "target": "w108",
+      "weight": 1.1
+    },
+    {
+      "source": "w098",
+      "target": "w099",
+      "weight": 1
+    },
+    {
+      "source": "w098",
+      "target": "w103",
+      "weight": 0.8
+    },
+    {
+      "source": "w098",
+      "target": "w109",
+      "weight": 0.5
+    },
+    {
+      "source": "w099",
+      "target": "w100",
+      "weight": 1
+    },
+    {
+      "source": "w099",
+      "target": "w104",
+      "weight": 0.9
+    },
+    {
+      "source": "w099",
+      "target": "w110",
+      "weight": 0.6
+    },
+    {
+      "source": "w100",
+      "target": "w101",
+      "weight": 1
+    },
+    {
+      "source": "w100",
+      "target": "w105",
+      "weight": 0.5
+    },
+    {
+      "source": "w100",
+      "target": "w111",
+      "weight": 0.7
+    },
+    {
+      "source": "w101",
+      "target": "w102",
+      "weight": 1
+    },
+    {
+      "source": "w101",
+      "target": "w106",
+      "weight": 0.6
+    },
+    {
+      "source": "w101",
+      "target": "w112",
+      "weight": 0.8
+    },
+    {
+      "source": "w102",
+      "target": "w103",
+      "weight": 1
+    },
+    {
+      "source": "w102",
+      "target": "w107",
+      "weight": 0.7
+    },
+    {
+      "source": "w102",
+      "target": "w113",
+      "weight": 0.9
+    },
+    {
+      "source": "w103",
+      "target": "w104",
+      "weight": 1
+    },
+    {
+      "source": "w103",
+      "target": "w108",
+      "weight": 0.8
+    },
+    {
+      "source": "w103",
+      "target": "w114",
+      "weight": 1
+    },
+    {
+      "source": "w104",
+      "target": "w105",
+      "weight": 1
+    },
+    {
+      "source": "w104",
+      "target": "w109",
+      "weight": 0.9
+    },
+    {
+      "source": "w104",
+      "target": "w115",
+      "weight": 1.1
+    },
+    {
+      "source": "w105",
+      "target": "w106",
+      "weight": 1
+    },
+    {
+      "source": "w105",
+      "target": "w110",
+      "weight": 0.5
+    },
+    {
+      "source": "w105",
+      "target": "w116",
+      "weight": 0.5
+    },
+    {
+      "source": "w106",
+      "target": "w107",
+      "weight": 1
+    },
+    {
+      "source": "w106",
+      "target": "w111",
+      "weight": 0.6
+    },
+    {
+      "source": "w106",
+      "target": "w117",
+      "weight": 0.6
+    },
+    {
+      "source": "w107",
+      "target": "w108",
+      "weight": 1
+    },
+    {
+      "source": "w107",
+      "target": "w112",
+      "weight": 0.7
+    },
+    {
+      "source": "w107",
+      "target": "w118",
+      "weight": 0.7
+    },
+    {
+      "source": "w108",
+      "target": "w109",
+      "weight": 1
+    },
+    {
+      "source": "w108",
+      "target": "w113",
+      "weight": 0.8
+    },
+    {
+      "source": "w108",
+      "target": "w119",
+      "weight": 0.8
+    },
+    {
+      "source": "w109",
+      "target": "w110",
+      "weight": 1
+    },
+    {
+      "source": "w109",
+      "target": "w114",
+      "weight": 0.9
+    },
+    {
+      "source": "w109",
+      "target": "w120",
+      "weight": 0.9
+    },
+    {
+      "source": "w110",
+      "target": "w111",
+      "weight": 1
+    },
+    {
+      "source": "w110",
+      "target": "w115",
+      "weight": 0.5
+    },
+    {
+      "source": "w110",
+      "target": "w121",
+      "weight": 1
+    },
+    {
+      "source": "w111",
+      "target": "w112",
+      "weight": 1
+    },
+    {
+      "source": "w111",
+      "target": "w116",
+      "weight": 0.6
+    },
+    {
+      "source": "w111",
+      "target": "w122",
+      "weight": 1.1
+    },
+    {
+      "source": "w112",
+      "target": "w113",
+      "weight": 1
+    },
+    {
+      "source": "w112",
+      "target": "w117",
+      "weight": 0.7
+    },
+    {
+      "source": "w112",
+      "target": "w123",
+      "weight": 0.5
+    },
+    {
+      "source": "w113",
+      "target": "w114",
+      "weight": 1
+    },
+    {
+      "source": "w113",
+      "target": "w118",
+      "weight": 0.8
+    },
+    {
+      "source": "w113",
+      "target": "w124",
+      "weight": 0.6
+    },
+    {
+      "source": "w114",
+      "target": "w115",
+      "weight": 1
+    },
+    {
+      "source": "w114",
+      "target": "w119",
+      "weight": 0.9
+    },
+    {
+      "source": "w114",
+      "target": "w125",
+      "weight": 0.7
+    },
+    {
+      "source": "w115",
+      "target": "w116",
+      "weight": 1
+    },
+    {
+      "source": "w115",
+      "target": "w120",
+      "weight": 0.5
+    },
+    {
+      "source": "w115",
+      "target": "w126",
+      "weight": 0.8
+    },
+    {
+      "source": "w116",
+      "target": "w117",
+      "weight": 1
+    },
+    {
+      "source": "w116",
+      "target": "w121",
+      "weight": 0.6
+    },
+    {
+      "source": "w116",
+      "target": "w127",
+      "weight": 0.9
+    },
+    {
+      "source": "w117",
+      "target": "w118",
+      "weight": 1
+    },
+    {
+      "source": "w117",
+      "target": "w122",
+      "weight": 0.7
+    },
+    {
+      "source": "w117",
+      "target": "w128",
+      "weight": 1
+    },
+    {
+      "source": "w118",
+      "target": "w119",
+      "weight": 1
+    },
+    {
+      "source": "w118",
+      "target": "w123",
+      "weight": 0.8
+    },
+    {
+      "source": "w118",
+      "target": "w129",
+      "weight": 1.1
+    },
+    {
+      "source": "w119",
+      "target": "w120",
+      "weight": 1
+    },
+    {
+      "source": "w119",
+      "target": "w124",
+      "weight": 0.9
+    },
+    {
+      "source": "w119",
+      "target": "w130",
+      "weight": 0.5
+    },
+    {
+      "source": "w120",
+      "target": "w121",
+      "weight": 1
+    },
+    {
+      "source": "w120",
+      "target": "w125",
+      "weight": 0.5
+    },
+    {
+      "source": "w120",
+      "target": "w131",
+      "weight": 0.6
+    },
+    {
+      "source": "w121",
+      "target": "w122",
+      "weight": 1
+    },
+    {
+      "source": "w121",
+      "target": "w126",
+      "weight": 0.6
+    },
+    {
+      "source": "w121",
+      "target": "w132",
+      "weight": 0.7
+    },
+    {
+      "source": "w122",
+      "target": "w123",
+      "weight": 1
+    },
+    {
+      "source": "w122",
+      "target": "w127",
+      "weight": 0.7
+    },
+    {
+      "source": "w122",
+      "target": "w133",
+      "weight": 0.8
+    },
+    {
+      "source": "w123",
+      "target": "w124",
+      "weight": 1
+    },
+    {
+      "source": "w123",
+      "target": "w128",
+      "weight": 0.8
+    },
+    {
+      "source": "w123",
+      "target": "w134",
+      "weight": 0.9
+    },
+    {
+      "source": "w124",
+      "target": "w125",
+      "weight": 1
+    },
+    {
+      "source": "w124",
+      "target": "w129",
+      "weight": 0.9
+    },
+    {
+      "source": "w124",
+      "target": "w135",
+      "weight": 1
+    },
+    {
+      "source": "w125",
+      "target": "w126",
+      "weight": 1
+    },
+    {
+      "source": "w125",
+      "target": "w130",
+      "weight": 0.5
+    },
+    {
+      "source": "w125",
+      "target": "w136",
+      "weight": 1.1
+    },
+    {
+      "source": "w126",
+      "target": "w127",
+      "weight": 1
+    },
+    {
+      "source": "w126",
+      "target": "w131",
+      "weight": 0.6
+    },
+    {
+      "source": "w126",
+      "target": "w137",
+      "weight": 0.5
+    },
+    {
+      "source": "w127",
+      "target": "w128",
+      "weight": 1
+    },
+    {
+      "source": "w127",
+      "target": "w132",
+      "weight": 0.7
+    },
+    {
+      "source": "w127",
+      "target": "w138",
+      "weight": 0.6
+    },
+    {
+      "source": "w128",
+      "target": "w129",
+      "weight": 1
+    },
+    {
+      "source": "w128",
+      "target": "w133",
+      "weight": 0.8
+    },
+    {
+      "source": "w128",
+      "target": "w139",
+      "weight": 0.7
+    },
+    {
+      "source": "w129",
+      "target": "w130",
+      "weight": 1
+    },
+    {
+      "source": "w129",
+      "target": "w134",
+      "weight": 0.9
+    },
+    {
+      "source": "w129",
+      "target": "w140",
+      "weight": 0.8
+    },
+    {
+      "source": "w130",
+      "target": "w131",
+      "weight": 1
+    },
+    {
+      "source": "w130",
+      "target": "w135",
+      "weight": 0.5
+    },
+    {
+      "source": "w130",
+      "target": "w141",
+      "weight": 0.9
+    },
+    {
+      "source": "w131",
+      "target": "w132",
+      "weight": 1
+    },
+    {
+      "source": "w131",
+      "target": "w136",
+      "weight": 0.6
+    },
+    {
+      "source": "w131",
+      "target": "w142",
+      "weight": 1
+    },
+    {
+      "source": "w132",
+      "target": "w133",
+      "weight": 1
+    },
+    {
+      "source": "w132",
+      "target": "w137",
+      "weight": 0.7
+    },
+    {
+      "source": "w132",
+      "target": "w143",
+      "weight": 1.1
+    },
+    {
+      "source": "w133",
+      "target": "w134",
+      "weight": 1
+    },
+    {
+      "source": "w133",
+      "target": "w138",
+      "weight": 0.8
+    },
+    {
+      "source": "w133",
+      "target": "w144",
+      "weight": 0.5
+    },
+    {
+      "source": "w134",
+      "target": "w135",
+      "weight": 1
+    },
+    {
+      "source": "w134",
+      "target": "w139",
+      "weight": 0.9
+    },
+    {
+      "source": "w134",
+      "target": "w145",
+      "weight": 0.6
+    },
+    {
+      "source": "w135",
+      "target": "w136",
+      "weight": 1
+    },
+    {
+      "source": "w135",
+      "target": "w140",
+      "weight": 0.5
+    },
+    {
+      "source": "w135",
+      "target": "w146",
+      "weight": 0.7
+    },
+    {
+      "source": "w136",
+      "target": "w137",
+      "weight": 1
+    },
+    {
+      "source": "w136",
+      "target": "w141",
+      "weight": 0.6
+    },
+    {
+      "source": "w136",
+      "target": "w147",
+      "weight": 0.8
+    },
+    {
+      "source": "w137",
+      "target": "w138",
+      "weight": 1
+    },
+    {
+      "source": "w137",
+      "target": "w142",
+      "weight": 0.7
+    },
+    {
+      "source": "w137",
+      "target": "w148",
+      "weight": 0.9
+    },
+    {
+      "source": "w138",
+      "target": "w139",
+      "weight": 1
+    },
+    {
+      "source": "w138",
+      "target": "w143",
+      "weight": 0.8
+    },
+    {
+      "source": "w138",
+      "target": "w149",
+      "weight": 1
+    },
+    {
+      "source": "w139",
+      "target": "w140",
+      "weight": 1
+    },
+    {
+      "source": "w139",
+      "target": "w144",
+      "weight": 0.9
+    },
+    {
+      "source": "w139",
+      "target": "w150",
+      "weight": 1.1
+    },
+    {
+      "source": "w140",
+      "target": "w141",
+      "weight": 1
+    },
+    {
+      "source": "w140",
+      "target": "w145",
+      "weight": 0.5
+    },
+    {
+      "source": "w140",
+      "target": "w151",
+      "weight": 0.5
+    },
+    {
+      "source": "w141",
+      "target": "w142",
+      "weight": 1
+    },
+    {
+      "source": "w141",
+      "target": "w146",
+      "weight": 0.6
+    },
+    {
+      "source": "w141",
+      "target": "w152",
+      "weight": 0.6
+    },
+    {
+      "source": "w142",
+      "target": "w143",
+      "weight": 1
+    },
+    {
+      "source": "w142",
+      "target": "w147",
+      "weight": 0.7
+    },
+    {
+      "source": "w142",
+      "target": "w153",
+      "weight": 0.7
+    },
+    {
+      "source": "w143",
+      "target": "w144",
+      "weight": 1
+    },
+    {
+      "source": "w143",
+      "target": "w148",
+      "weight": 0.8
+    },
+    {
+      "source": "w143",
+      "target": "w154",
+      "weight": 0.8
+    },
+    {
+      "source": "w144",
+      "target": "w145",
+      "weight": 1
+    },
+    {
+      "source": "w144",
+      "target": "w149",
+      "weight": 0.9
+    },
+    {
+      "source": "w144",
+      "target": "w155",
+      "weight": 0.9
+    },
+    {
+      "source": "w145",
+      "target": "w146",
+      "weight": 1
+    },
+    {
+      "source": "w145",
+      "target": "w150",
+      "weight": 0.5
+    },
+    {
+      "source": "w145",
+      "target": "w156",
+      "weight": 1
+    },
+    {
+      "source": "w146",
+      "target": "w147",
+      "weight": 1
+    },
+    {
+      "source": "w146",
+      "target": "w151",
+      "weight": 0.6
+    },
+    {
+      "source": "w146",
+      "target": "w157",
+      "weight": 1.1
+    },
+    {
+      "source": "w147",
+      "target": "w148",
+      "weight": 1
+    },
+    {
+      "source": "w147",
+      "target": "w152",
+      "weight": 0.7
+    },
+    {
+      "source": "w147",
+      "target": "w158",
+      "weight": 0.5
+    },
+    {
+      "source": "w148",
+      "target": "w149",
+      "weight": 1
+    },
+    {
+      "source": "w148",
+      "target": "w153",
+      "weight": 0.8
+    },
+    {
+      "source": "w148",
+      "target": "w159",
+      "weight": 0.6
+    },
+    {
+      "source": "w149",
+      "target": "w150",
+      "weight": 1
+    },
+    {
+      "source": "w149",
+      "target": "w154",
+      "weight": 0.9
+    },
+    {
+      "source": "w149",
+      "target": "w160",
+      "weight": 0.7
+    },
+    {
+      "source": "w150",
+      "target": "w151",
+      "weight": 1
+    },
+    {
+      "source": "w150",
+      "target": "w155",
+      "weight": 0.5
+    },
+    {
+      "source": "w150",
+      "target": "w161",
+      "weight": 0.8
+    },
+    {
+      "source": "w151",
+      "target": "w152",
+      "weight": 1
+    },
+    {
+      "source": "w151",
+      "target": "w156",
+      "weight": 0.6
+    },
+    {
+      "source": "w151",
+      "target": "w162",
+      "weight": 0.9
+    },
+    {
+      "source": "w152",
+      "target": "w153",
+      "weight": 1
+    },
+    {
+      "source": "w152",
+      "target": "w157",
+      "weight": 0.7
+    },
+    {
+      "source": "w152",
+      "target": "w163",
+      "weight": 1
+    },
+    {
+      "source": "w153",
+      "target": "w154",
+      "weight": 1
+    },
+    {
+      "source": "w153",
+      "target": "w158",
+      "weight": 0.8
+    },
+    {
+      "source": "w153",
+      "target": "w164",
+      "weight": 1.1
+    },
+    {
+      "source": "w154",
+      "target": "w155",
+      "weight": 1
+    },
+    {
+      "source": "w154",
+      "target": "w159",
+      "weight": 0.9
+    },
+    {
+      "source": "w154",
+      "target": "w165",
+      "weight": 0.5
+    },
+    {
+      "source": "w155",
+      "target": "w156",
+      "weight": 1
+    },
+    {
+      "source": "w155",
+      "target": "w160",
+      "weight": 0.5
+    },
+    {
+      "source": "w155",
+      "target": "w166",
+      "weight": 0.6
+    },
+    {
+      "source": "w156",
+      "target": "w157",
+      "weight": 1
+    },
+    {
+      "source": "w156",
+      "target": "w161",
+      "weight": 0.6
+    },
+    {
+      "source": "w156",
+      "target": "w167",
+      "weight": 0.7
+    },
+    {
+      "source": "w157",
+      "target": "w158",
+      "weight": 1
+    },
+    {
+      "source": "w157",
+      "target": "w162",
+      "weight": 0.7
+    },
+    {
+      "source": "w157",
+      "target": "w168",
+      "weight": 0.8
+    },
+    {
+      "source": "w158",
+      "target": "w159",
+      "weight": 1
+    },
+    {
+      "source": "w158",
+      "target": "w163",
+      "weight": 0.8
+    },
+    {
+      "source": "w158",
+      "target": "w169",
+      "weight": 0.9
+    },
+    {
+      "source": "w159",
+      "target": "w160",
+      "weight": 1
+    },
+    {
+      "source": "w159",
+      "target": "w164",
+      "weight": 0.9
+    },
+    {
+      "source": "w159",
+      "target": "w170",
+      "weight": 1
+    },
+    {
+      "source": "w160",
+      "target": "w161",
+      "weight": 1
+    },
+    {
+      "source": "w160",
+      "target": "w165",
+      "weight": 0.5
+    },
+    {
+      "source": "w160",
+      "target": "w171",
+      "weight": 1.1
+    },
+    {
+      "source": "w161",
+      "target": "w162",
+      "weight": 1
+    },
+    {
+      "source": "w161",
+      "target": "w166",
+      "weight": 0.6
+    },
+    {
+      "source": "w161",
+      "target": "w172",
+      "weight": 0.5
+    },
+    {
+      "source": "w162",
+      "target": "w163",
+      "weight": 1
+    },
+    {
+      "source": "w162",
+      "target": "w167",
+      "weight": 0.7
+    },
+    {
+      "source": "w162",
+      "target": "w173",
+      "weight": 0.6
+    },
+    {
+      "source": "w163",
+      "target": "w164",
+      "weight": 1
+    },
+    {
+      "source": "w163",
+      "target": "w168",
+      "weight": 0.8
+    },
+    {
+      "source": "w163",
+      "target": "w174",
+      "weight": 0.7
+    },
+    {
+      "source": "w164",
+      "target": "w165",
+      "weight": 1
+    },
+    {
+      "source": "w164",
+      "target": "w169",
+      "weight": 0.9
+    },
+    {
+      "source": "w164",
+      "target": "w175",
+      "weight": 0.8
+    },
+    {
+      "source": "w165",
+      "target": "w166",
+      "weight": 1
+    },
+    {
+      "source": "w165",
+      "target": "w170",
+      "weight": 0.5
+    },
+    {
+      "source": "w165",
+      "target": "w176",
+      "weight": 0.9
+    },
+    {
+      "source": "w166",
+      "target": "w167",
+      "weight": 1
+    },
+    {
+      "source": "w166",
+      "target": "w171",
+      "weight": 0.6
+    },
+    {
+      "source": "w166",
+      "target": "w177",
+      "weight": 1
+    },
+    {
+      "source": "w167",
+      "target": "w168",
+      "weight": 1
+    },
+    {
+      "source": "w167",
+      "target": "w172",
+      "weight": 0.7
+    },
+    {
+      "source": "w167",
+      "target": "w178",
+      "weight": 1.1
+    },
+    {
+      "source": "w168",
+      "target": "w169",
+      "weight": 1
+    },
+    {
+      "source": "w168",
+      "target": "w173",
+      "weight": 0.8
+    },
+    {
+      "source": "w168",
+      "target": "w179",
+      "weight": 0.5
+    },
+    {
+      "source": "w169",
+      "target": "w170",
+      "weight": 1
+    },
+    {
+      "source": "w169",
+      "target": "w174",
+      "weight": 0.9
+    },
+    {
+      "source": "w169",
+      "target": "w180",
+      "weight": 0.6
+    },
+    {
+      "source": "w170",
+      "target": "w171",
+      "weight": 1
+    },
+    {
+      "source": "w170",
+      "target": "w175",
+      "weight": 0.5
+    },
+    {
+      "source": "w170",
+      "target": "w181",
+      "weight": 0.7
+    },
+    {
+      "source": "w171",
+      "target": "w172",
+      "weight": 1
+    },
+    {
+      "source": "w171",
+      "target": "w176",
+      "weight": 0.6
+    },
+    {
+      "source": "w171",
+      "target": "w182",
+      "weight": 0.8
+    },
+    {
+      "source": "w172",
+      "target": "w173",
+      "weight": 1
+    },
+    {
+      "source": "w172",
+      "target": "w177",
+      "weight": 0.7
+    },
+    {
+      "source": "w172",
+      "target": "w183",
+      "weight": 0.9
+    },
+    {
+      "source": "w173",
+      "target": "w174",
+      "weight": 1
+    },
+    {
+      "source": "w173",
+      "target": "w178",
+      "weight": 0.8
+    },
+    {
+      "source": "w173",
+      "target": "w184",
+      "weight": 1
+    },
+    {
+      "source": "w174",
+      "target": "w175",
+      "weight": 1
+    },
+    {
+      "source": "w174",
+      "target": "w179",
+      "weight": 0.9
+    },
+    {
+      "source": "w174",
+      "target": "w185",
+      "weight": 1.1
+    },
+    {
+      "source": "w175",
+      "target": "w176",
+      "weight": 1
+    },
+    {
+      "source": "w175",
+      "target": "w180",
+      "weight": 0.5
+    },
+    {
+      "source": "w175",
+      "target": "w186",
+      "weight": 0.5
+    },
+    {
+      "source": "w176",
+      "target": "w177",
+      "weight": 1
+    },
+    {
+      "source": "w176",
+      "target": "w181",
+      "weight": 0.6
+    },
+    {
+      "source": "w176",
+      "target": "w187",
+      "weight": 0.6
+    },
+    {
+      "source": "w177",
+      "target": "w178",
+      "weight": 1
+    },
+    {
+      "source": "w177",
+      "target": "w182",
+      "weight": 0.7
+    },
+    {
+      "source": "w177",
+      "target": "w188",
+      "weight": 0.7
+    },
+    {
+      "source": "w178",
+      "target": "w179",
+      "weight": 1
+    },
+    {
+      "source": "w178",
+      "target": "w183",
+      "weight": 0.8
+    },
+    {
+      "source": "w178",
+      "target": "w189",
+      "weight": 0.8
+    },
+    {
+      "source": "w179",
+      "target": "w180",
+      "weight": 1
+    },
+    {
+      "source": "w179",
+      "target": "w184",
+      "weight": 0.9
+    },
+    {
+      "source": "w179",
+      "target": "w190",
+      "weight": 0.9
+    },
+    {
+      "source": "w180",
+      "target": "w181",
+      "weight": 1
+    },
+    {
+      "source": "w180",
+      "target": "w185",
+      "weight": 0.5
+    },
+    {
+      "source": "w180",
+      "target": "w191",
+      "weight": 1
+    },
+    {
+      "source": "w181",
+      "target": "w182",
+      "weight": 1
+    },
+    {
+      "source": "w181",
+      "target": "w186",
+      "weight": 0.6
+    },
+    {
+      "source": "w181",
+      "target": "w192",
+      "weight": 1.1
+    },
+    {
+      "source": "w182",
+      "target": "w183",
+      "weight": 1
+    },
+    {
+      "source": "w182",
+      "target": "w187",
+      "weight": 0.7
+    },
+    {
+      "source": "w182",
+      "target": "w193",
+      "weight": 0.5
+    },
+    {
+      "source": "w183",
+      "target": "w184",
+      "weight": 1
+    },
+    {
+      "source": "w183",
+      "target": "w188",
+      "weight": 0.8
+    },
+    {
+      "source": "w183",
+      "target": "w194",
+      "weight": 0.6
+    },
+    {
+      "source": "w184",
+      "target": "w185",
+      "weight": 1
+    },
+    {
+      "source": "w184",
+      "target": "w189",
+      "weight": 0.9
+    },
+    {
+      "source": "w184",
+      "target": "w195",
+      "weight": 0.7
+    },
+    {
+      "source": "w185",
+      "target": "w186",
+      "weight": 1
+    },
+    {
+      "source": "w185",
+      "target": "w190",
+      "weight": 0.5
+    },
+    {
+      "source": "w185",
+      "target": "w196",
+      "weight": 0.8
+    },
+    {
+      "source": "w186",
+      "target": "w187",
+      "weight": 1
+    },
+    {
+      "source": "w186",
+      "target": "w191",
+      "weight": 0.6
+    },
+    {
+      "source": "w186",
+      "target": "w197",
+      "weight": 0.9
+    },
+    {
+      "source": "w187",
+      "target": "w188",
+      "weight": 1
+    },
+    {
+      "source": "w187",
+      "target": "w192",
+      "weight": 0.7
+    },
+    {
+      "source": "w187",
+      "target": "w198",
+      "weight": 1
+    },
+    {
+      "source": "w188",
+      "target": "w189",
+      "weight": 1
+    },
+    {
+      "source": "w188",
+      "target": "w193",
+      "weight": 0.8
+    },
+    {
+      "source": "w188",
+      "target": "w199",
+      "weight": 1.1
+    },
+    {
+      "source": "w189",
+      "target": "w190",
+      "weight": 1
+    },
+    {
+      "source": "w189",
+      "target": "w194",
+      "weight": 0.9
+    },
+    {
+      "source": "w189",
+      "target": "w200",
+      "weight": 0.5
+    },
+    {
+      "source": "w190",
+      "target": "w191",
+      "weight": 1
+    },
+    {
+      "source": "w190",
+      "target": "w195",
+      "weight": 0.5
+    },
+    {
+      "source": "w190",
+      "target": "w001",
+      "weight": 0.6
+    },
+    {
+      "source": "w191",
+      "target": "w192",
+      "weight": 1
+    },
+    {
+      "source": "w191",
+      "target": "w196",
+      "weight": 0.6
+    },
+    {
+      "source": "w191",
+      "target": "w002",
+      "weight": 0.7
+    },
+    {
+      "source": "w192",
+      "target": "w193",
+      "weight": 1
+    },
+    {
+      "source": "w192",
+      "target": "w197",
+      "weight": 0.7
+    },
+    {
+      "source": "w192",
+      "target": "w003",
+      "weight": 0.8
+    },
+    {
+      "source": "w193",
+      "target": "w194",
+      "weight": 1
+    },
+    {
+      "source": "w193",
+      "target": "w198",
+      "weight": 0.8
+    },
+    {
+      "source": "w193",
+      "target": "w004",
+      "weight": 0.9
+    },
+    {
+      "source": "w194",
+      "target": "w195",
+      "weight": 1
+    },
+    {
+      "source": "w194",
+      "target": "w199",
+      "weight": 0.9
+    },
+    {
+      "source": "w194",
+      "target": "w005",
+      "weight": 1
+    },
+    {
+      "source": "w195",
+      "target": "w196",
+      "weight": 1
+    },
+    {
+      "source": "w195",
+      "target": "w200",
+      "weight": 0.5
+    },
+    {
+      "source": "w195",
+      "target": "w006",
+      "weight": 1.1
+    },
+    {
+      "source": "w196",
+      "target": "w197",
+      "weight": 1
+    },
+    {
+      "source": "w196",
+      "target": "w001",
+      "weight": 0.6
+    },
+    {
+      "source": "w196",
+      "target": "w007",
+      "weight": 0.5
+    },
+    {
+      "source": "w197",
+      "target": "w198",
+      "weight": 1
+    },
+    {
+      "source": "w197",
+      "target": "w002",
+      "weight": 0.7
+    },
+    {
+      "source": "w197",
+      "target": "w008",
+      "weight": 0.6
+    },
+    {
+      "source": "w198",
+      "target": "w199",
+      "weight": 1
+    },
+    {
+      "source": "w198",
+      "target": "w003",
+      "weight": 0.8
+    },
+    {
+      "source": "w198",
+      "target": "w009",
+      "weight": 0.7
+    },
+    {
+      "source": "w199",
+      "target": "w200",
+      "weight": 1
+    },
+    {
+      "source": "w199",
+      "target": "w004",
+      "weight": 0.9
+    },
+    {
+      "source": "w199",
+      "target": "w010",
+      "weight": 0.8
+    },
+    {
+      "source": "w200",
+      "target": "w001",
+      "weight": 1
+    },
+    {
+      "source": "w200",
+      "target": "w005",
+      "weight": 0.5
+    },
+    {
+      "source": "w200",
+      "target": "w011",
+      "weight": 0.9
+    }
+  ]
+}

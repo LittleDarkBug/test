@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "Graphe de réseau social",
+    "description": "Exemple de structure de connexions sociales"
+  },
+  "nodes": [
+    { "id": "user1", "label": "Alice", "attributes": { "type": "influenceur", "followers": 1500 } },
+    { "id": "user2", "label": "Bob", "attributes": { "type": "utilisateur", "followers": 120 } },
+    { "id": "user3", "label": "Charlie", "attributes": { "type": "utilisateur", "followers": 80 } },
+    { "id": "user4", "label": "Diana", "attributes": { "type": "influenceur", "followers": 2300 } },
+    { "id": "user5", "label": "Eve", "attributes": { "type": "utilisateur", "followers": 200 } },
+    { "id": "user6", "label": "Frank", "attributes": { "type": "utilisateur", "followers": 95 } },
+    { "id": "user7", "label": "Grace", "attributes": { "type": "moderateur", "followers": 500 } },
+    { "id": "user8", "label": "Henry", "attributes": { "type": "utilisateur", "followers": 150 } },
+    { "id": "user9", "label": "Iris", "attributes": { "type": "influenceur", "followers": 1800 } },
+    { "id": "user10", "label": "Jack", "attributes": { "type": "utilisateur", "followers": 75 } }
+  ],
+  "edges": [
+    { "source": "user1", "target": "user2", "weight": 3 },
+    { "source": "user1", "target": "user3", "weight": 2 },
+    { "source": "user1", "target": "user4", "weight": 5 },
+    { "source": "user2", "target": "user5", "weight": 1 },
+    { "source": "user3", "target": "user6", "weight": 2 },
+    { "source": "user4", "target": "user7", "weight": 4 },
+    { "source": "user4", "target": "user9", "weight": 6 },
+    { "source": "user5", "target": "user8", "weight": 1 },
+    { "source": "user7", "target": "user8", "weight": 3 },
+    { "source": "user7", "target": "user9", "weight": 2 },
+    { "source": "user9", "target": "user10", "weight": 1 },
+    { "source": "user6", "target": "user10", "weight": 2 }
+  ]
+}
